@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oulah Master Paint | Professional Painting Services</title>
+<meta name="description" content="Oulah Master Paint - Interior, exterior, texture and waterproofing painting in Coast, Nairobi and Nyanza. Call 0743854601">
+<link rel="icon" href="logo.jpg">
+<style>
+body{font-family:Arial,sans-serif;margin:0;color:#222;padding-bottom:70px}
+header{display:flex;align-items:center;gap:15px;padding:15px}
+header img{width:90px} h1{color:#062654;margin:0}
+h1 span{color:#ff7a00;display:block;font-size:22px}
+.hero img{width:100%;height:380px;object-fit:cover;display:block}
+.hero div{background:#062654;color:white;padding:25px}
+section{padding:25px} h2{color:#062654}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gallery img{width:100%;height:220px;object-fit:cover;border-radius:12px}
+.buttons{position:fixed;bottom:0;left:0;right:0;display:flex}
+.buttons a{flex:1;text-align:center;padding:18px;color:white;text-decoration:none;font-weight:bold}
+.call{background:#ff7a00}.wa{background:#25d366}
+footer{background:#062654;color:white;text-align:center;padding:20px}
+input,textarea{width:100%;padding:12px;margin:10px 0;box-sizing:border-box}
+#stars{font-size:35px;cursor:pointer;color:#ccc}
+.review-btn{width:100%;padding:16px;background:#ff7a00;color:white;border:0;font-weight:bold;font-size:16px;border-radius:8px}
+</style>
+</head>
+<body>
+<header><img src="logo.jpg" alt="Oulah Master Paint logo"><h1>OULAH <span>MASTER PAINT</span></h1></header>
+
+<div class="hero">
+<img src="worck2.jpg" alt="House painted by Oulah Master Paint">
+<div><h2 style="color:white">All Painting Services</h2>
+<p>Homes, Apartments, Schools &amp; Offices</p>
+<p>Serving Coast, Nairobi &amp; Neighbours, and Nyanza</p></div>
+</div>
+
+<section><h2>Our Services</h2>
+<ul>
+<li>Interior &amp; Exterior Painting</li>
+<li>Texture &amp; Decorative Finishes</li>
+<li>Gates, Metal &amp; Wood Painting</li>
+<li>Waterproofing &amp; Repainting</li>
+<li>All Painting Services</li>
+</ul></section>
+
+<section><h2>Why Choose Us</h2>
+<ul>
+<li>Clean and neat work</li>
+<li>Fair prices, free quotation</li>
+<li>On time and reliable</li>
+<li>Quality paints and finishing</li>
+</ul></section>
+
+<section><h2>Recent Work</h2><div class="gallery">
+<img src="worck2.jpg" alt="Painted house exterior" loading="lazy"><img src="worck3.jpg" alt="Interior painting work" loading="lazy">
+<img src="worck4.jpg" alt="Texture painting finish" loading="lazy"><img src="worck5.jpg" alt="Repainted home" loading="lazy">
+<img src="worck6.jpg" alt="Decorative painting work" loading="lazy"><img src="worck7.jpg" alt="Finished painting project" loading="lazy">
+</div></section>
+
+<section><h2>Rate &amp; Comment</h2>
+<p>Tap stars to rate our services:</p>
+<div id="stars">
+<span onclick="rate(1)">★</span><span onclick="rate(2)">★</span><span onclick="rate(3)">★</span><span onclick="rate(4)">★</span><span onclick="rate(5)">★</span>
+</div>
+<input id="cname" placeholder="Your name">
+<textarea id="comment" placeholder="Talk about our services..." rows="4"></textarea>
+<button class="review-btn" onclick="sendReview()">Send Comment &amp; Rating</button>
+</section>
+
+<section><h2>Contact Us</h2>
+<p>Phone / WhatsApp: <a href="tel:+254743854601">0743854601</a></p>
+<p>Email: frcteacher001@gmail.com</p>
+<p>Coast: Mtwapa, Bamburi, Nyali, Mombasa | Nairobi &amp; Neighbours | Nyanza</p>
+</section>
+
+<footer>© Oulah Master Paint. All Painting Services.</footer>
+
+<div class="buttons">
+<a class="call" href="tel:+254743854601">Call Now</a>
+<a class="wa" href="https://wa.me/254743854601">WhatsApp</a>
+</div>
+
+<script>
+let stars=5; rate(5);
+function rate(n){stars=n;document.querySelectorAll('#stars span').forEach((s,i)=>s.style.color=i<n?'#ff7a00':'#ccc')}
+function sendReview(){
+let msg='Hello Oulah Master Paint%0AName: '+encodeURIComponent(cname.value)+'%0ARating: '+stars+' stars%0AComment: '+encodeURIComponent(comment.value);
+window.open('https://wa.me/254743854601?text='+msg);
+}
+</script>
+</body>
+</html>
